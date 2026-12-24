@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hbouzourdaz.github.io/virtual-lab/sitemap.xml
