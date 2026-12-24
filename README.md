@@ -16,6 +16,8 @@
 |---|---|
 | ![مخبر العلوم الطبيعية](img/bio.webp) | ![ساحة المتوسطة](img/yard.webp) |
 
+تعليق عربي يقرأ الخطوات والأسئلة والشرح في الأنشطة كلها، وأصوات تتبع التجربة: الغليان والفوران والموقد والمحرك ونبض القلب. [اسمع عينة](https://hbouzourdaz.github.io/virtual-lab/audio/sample.mp3)
+
 ## من الأنشطة
 | | | |
 |---|---|---|
@@ -34,10 +36,10 @@
 GitHub لا يقبل ملفًا أكبر من 100 ميغابايت، فالمثبّت في `download/` ثلاثة أجزاء. زر الموقع يجمعها ويفحصها وحده. يدويًا: نزّل الأجزاء الثلاثة في مجلد واحد، وافتح فيه موجه الأوامر (cmd) ونفّذ:
 
 ```bat
-copy /b Scientific-Laboratory-Pro-Setup-2.1.1.exe.part1+Scientific-Laboratory-Pro-Setup-2.1.1.exe.part2+Scientific-Laboratory-Pro-Setup-2.1.1.exe.part3 Scientific-Laboratory-Pro-Setup-2.1.1.exe
+copy /b Scientific-Laboratory-Pro-Setup-2.2.0.exe.part1+Scientific-Laboratory-Pro-Setup-2.2.0.exe.part2+Scientific-Laboratory-Pro-Setup-2.2.0.exe.part3 Scientific-Laboratory-Pro-Setup-2.2.0.exe
 ```
 
-بصمة SHA-256 للملف الناتج: `0b18cb11a1bf9efe57e25b973c4e0887df3ba5c8036dbc01032e94d80c07887a`
+بصمة SHA-256 للملف الناتج: `79537daa2f958188b16a330fd636db19fe3b8913dfc0e3294cf8db61400994bd`
 
 ## ملاحظات
 - يحتاج ويندوز 10 أو 11 (64 بت)، أو متصفحًا حديثًا يدعم WebGL 2.
@@ -45,6 +47,7 @@ copy /b Scientific-Laboratory-Pro-Setup-2.1.1.exe.part1+Scientific-Laboratory-Pr
 - مشروع مستقل، غير صادر عن وزارة التربية الوطنية.
 - أثاث القاعة وديكورها من مجسمات مرخصة CC BY 4.0، ومصادرها في أسفل الموقع.
 - المجسم التشريحي معدّل عن BodyParts3D, © The Database Center for Life Science، بترخيص CC BY-SA 2.1 JP، ونسخته المفتوحة في [`app/body.glb.gz`](app/body.glb.gz) مع [الترخيص](app/LICENSE-body.txt).
+- التعليق العربي مولّد مسبقًا بـ [Piper](https://github.com/OHF-voice/piper1-gpl)، صوت ar_JO-kareem. التفاصيل في [LICENSE-voice.txt](app/LICENSE-voice.txt).
 - توزيع أنشطة علوم الطبيعة والحياة على السنوات مؤقت، ويحتاج مراجعة أستاذ المادة.
 
 © 2026 الأستاذ حكيم بوزورداز. جميع الحقوق محفوظة.

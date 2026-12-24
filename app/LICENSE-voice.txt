@@ -1,0 +1,11 @@
+voice-ar.bin — Arabic voice commentary
+
+Generated offline with Piper (https://github.com/OHF-voice/piper1-gpl, GPL-3.0-or-later), used only as a tool:
+no Piper code or voice model is shipped with this software.
+Voice model: ar_JO-kareem-medium, https://huggingface.co/rhasspy/piper-voices (repository tagged MIT).
+Training recordings: https://github.com/AliMokhammad/arabicttstrain. The model card says "License: See URL";
+no licence text was found at that address. It was fine-tuned from the "rdh" voice, listed as CC0.
+Texts: written for this software.
+
+التعليق مولّد مسبقًا بمحرك Piper من نصوص كُتبت لهذا البرنامج. مستودع الأصوات موسوم برخصة MIT،
+أما تسجيلات التدريب فلم نجد لها نص ترخيص في مصدرها. يمكن توليد التعليق كله بصوت آخر بأمرين: voice/synth.py ثم scripts/voice.mjs.
