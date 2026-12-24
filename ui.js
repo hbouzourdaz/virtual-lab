@@ -1,0 +1,7 @@
+/* مشترك بين الصفحة الرئيسة وصفحة التفعيل: السمة، والقائمة، وشريط التقدم، وتكبير الصور */
+{ const $ = (i) => document.getElementById(i), H = document.documentElement, th = $('theme'), nav = $('nav'), mn = $('menu');
+  const paint = () => { const d = H.dataset.theme === 'dark'; th.setAttribute('aria-pressed', String(d)); th.querySelector('use').setAttribute('href', d ? '#i-sun' : '#i-moon'); };
+  th.onclick = () => { if (H.dataset.theme) delete H.dataset.theme; else H.dataset.theme = 'dark'; try { localStorage.vlTheme = H.dataset.theme || ''; } catch { /* */ } paint(); }; paint();
+  const open = (o) => { nav.classList.toggle('open', o); mn.setAttribute('aria-expanded', String(o)); }; mn.onclick = () => open(!nav.classList.contains('open')); $('links').onclick = (e) => e.target.closest('a') && open(false); addEventListener('keydown', (e) => { if (e.key === 'Escape' && nav.classList.contains('open')) { open(false); mn.focus(); } }); addEventListener('pointerdown', (e) => nav.contains(e.target) || open(false));
+  const bar = $('prog'); if (bar) { const f = () => { const m = H.scrollHeight - H.clientHeight; bar.style.transform = `scaleX(${m > 0 ? H.scrollTop / m : 0})`; }; addEventListener('scroll', f, { passive: true }); f(); }
+  const lb = $('lb'); if (lb) { for (const b of document.querySelectorAll('.zoom button')) b.onclick = () => { const s = b.querySelector('img'), i = lb.querySelector('img'); i.src = s.src; i.alt = s.alt; lb.showModal(); }; lb.onclick = (e) => e.target.tagName !== 'IMG' && lb.close(); } }

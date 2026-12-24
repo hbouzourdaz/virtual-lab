@@ -25,7 +25,7 @@
 
 ## التفعيل
 1. افتح نسخة ويندوز أو نسخة الويب، فيظهر معرّف جهازك.
-2. أرسل الطلب عبر واتساب أو تيليغرام من الشاشة نفسها، أو من [الموقع](https://hbouzourdaz.github.io/virtual-lab/#activate).
+2. أرسل الطلب عبر واتساب أو تيليغرام من الشاشة نفسها، أو من [الموقع](https://hbouzourdaz.github.io/virtual-lab/activate/).
 3. ألصق الرد كاملًا في خانة رمز التفعيل.
 
 التجربة 7 أيام مجانًا. [الأسعار](https://hbouzourdaz.github.io/virtual-lab/#prices)
@@ -34,10 +34,10 @@
 GitHub لا يقبل ملفًا أكبر من 100 ميغابايت، فالمثبّت في `download/` ثلاثة أجزاء. زر الموقع يجمعها ويفحصها وحده. يدويًا: نزّل الأجزاء الثلاثة في مجلد واحد، وافتح فيه موجه الأوامر (cmd) ونفّذ:
 
 ```bat
-copy /b Scientific-Laboratory-Pro-Setup-2.1.0.exe.part1+Scientific-Laboratory-Pro-Setup-2.1.0.exe.part2+Scientific-Laboratory-Pro-Setup-2.1.0.exe.part3 Scientific-Laboratory-Pro-Setup-2.1.0.exe
+copy /b Scientific-Laboratory-Pro-Setup-2.1.1.exe.part1+Scientific-Laboratory-Pro-Setup-2.1.1.exe.part2+Scientific-Laboratory-Pro-Setup-2.1.1.exe.part3 Scientific-Laboratory-Pro-Setup-2.1.1.exe
 ```
 
-بصمة SHA-256 للملف الناتج: `95d6f4ab3ed83083d1ba4483b9e06c41b137de116066b18946756dbb3b3b59cb`
+بصمة SHA-256 للملف الناتج: `0b18cb11a1bf9efe57e25b973c4e0887df3ba5c8036dbc01032e94d80c07887a`
 
 ## ملاحظات
 - يحتاج ويندوز 10 أو 11 (64 بت)، أو متصفحًا حديثًا يدعم WebGL 2.

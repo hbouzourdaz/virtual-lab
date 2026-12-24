@@ -1,4 +1,4 @@
-const C='vlab-gate-16ba8ba2a0',F=["./","./cover.webp","./font-ar.woff2","./font-la.woff2","./manifest.webmanifest","./icon.svg","./icon-192.png","./icon-512.png"];
+const C='vlab-gate-2638d14d0c',F=["./","./bottle.webp","./type.bin","./manifest.webmanifest","./icon.svg","./icon-192.png","./icon-512.png"];
 /* الكتلة الكبيرة تُخزن عند أول فتح فلا تُنزّل مرتين. وعند التحديث تُنزّل مع النسخة الجديدة قبل حذف القديمة */
 self.addEventListener('install',e=>e.waitUntil(caches.keys().then(async k=>{const old=k.some(x=>x.startsWith('vlab-gate-')&&x!==C),c=await caches.open(C);await c.addAll([...F,...(old?['./lab.bin']:[])].map(u=>new Request(u,{cache:'reload'})));await self.skipWaiting()})));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('vlab-')&&x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
