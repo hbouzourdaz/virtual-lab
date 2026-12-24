@@ -1,21 +1,26 @@
 <div dir="rtl">
 
-# المختبر الافتراضي
+# Scientific Laboratory Pro — المختبر الافتراضي
 
-مختبر علوم ثلاثي الأبعاد للتعليم المتوسط: 104 أنشطة عملية للسنوات الأربع، تُنجز باليدين داخل قاعة تتجول فيها. يعمل دون إنترنت بعد التفعيل.
+مختبر علوم ثلاثي الأبعاد للتعليم المتوسط: 161 نشاطًا عمليًا في الفيزياء والكيمياء وعلوم الطبيعة والحياة، تُنجز باليدين في أربعة أماكن تتجول فيها. يعمل دون إنترنت بعد التفعيل.
 
-**[زر الموقع](https://hbouzourdaz.github.io/virtual-lab/)** · **[نزّل نسخة ويندوز](https://github.com/hbouzourdaz/virtual-lab/raw/main/download/VirtualLab-Setup-1.0.0.exe)** · **[افتح نسخة الويب](https://hbouzourdaz.github.io/virtual-lab/app/)**
+**[زر الموقع](https://hbouzourdaz.github.io/virtual-lab/)** · **[نزّل نسخة ويندوز](https://hbouzourdaz.github.io/virtual-lab/#download)** · **[افتح نسخة الويب](https://hbouzourdaz.github.io/virtual-lab/app/)**
 
 ![من داخل المختبر](img/og.jpg)
 
-| القاعة | الورشة | الساحة |
-|---|---|---|
-| ![القاعة الحديثة](img/hall.webp) | ![ورشة العلوم الفيزيائية](img/shop.webp) | ![ساحة المتوسطة](img/yard.webp) |
+| القاعة الحديثة | ورشة العلوم الفيزيائية |
+|---|---|
+| ![القاعة الحديثة](img/hall.webp) | ![ورشة العلوم الفيزيائية](img/shop.webp) |
+
+| مخبر العلوم الطبيعية والحياة | ساحة المتوسطة |
+|---|---|
+| ![مخبر العلوم الطبيعية](img/bio.webp) | ![ساحة المتوسطة](img/yard.webp) |
 
 ## من الأنشطة
 | | | |
 |---|---|---|
 | ![](img/a/m4-ion.webp) أي محلول ينقل التيار؟ | ![](img/a/m2-flame.webp) لهب أزرق أم لهب أصفر؟ | ![](img/a/l3-add.webp) أحمر + أخضر + أزرق |
+| ![](img/a/b0-onion.webp) بشرة البصل تحت المجهر | ![](img/a/b0-puzzle.webp) فكك الجسم وركّبه | ![](img/a/b2-forest.webp) من يأكل من في الغابة؟ |
 | ![](img/a/e3-ohm.webp) ارسم U بدلالة I | ![](img/a/m1-chroma.webp) هل الحبر خليط؟ | ![](img/a/l1-day.webp) الليل والنهار في الجزائر |
 
 ## التفعيل
@@ -25,11 +30,22 @@
 
 التجربة 7 أيام مجانًا. [الأسعار](https://hbouzourdaz.github.io/virtual-lab/#prices)
 
+## التنزيل دون الموقع
+GitHub لا يقبل ملفًا أكبر من 100 ميغابايت، فالمثبّت في `download/` ثلاثة أجزاء. زر الموقع يجمعها ويفحصها وحده. يدويًا: نزّل الأجزاء الثلاثة في مجلد واحد، وافتح فيه موجه الأوامر (cmd) ونفّذ:
+
+```bat
+copy /b Scientific-Laboratory-Pro-Setup-2.0.0.exe.part1+Scientific-Laboratory-Pro-Setup-2.0.0.exe.part2+Scientific-Laboratory-Pro-Setup-2.0.0.exe.part3 Scientific-Laboratory-Pro-Setup-2.0.0.exe
+```
+
+بصمة SHA-256 للملف الناتج: `9594de7b9f04877b9150d315e0037635ca41d80dca69272527ab70a4a6f50699`
+
 ## ملاحظات
 - يحتاج ويندوز 10 أو 11 (64 بت)، أو متصفحًا حديثًا يدعم WebGL 2.
 - قد يعرض ويندوز تحذير SmartScreen لأن الملف غير موقّع بشهادة: «مزيد من المعلومات» ثم «تشغيل على أي حال».
 - مشروع مستقل، غير صادر عن وزارة التربية الوطنية.
 - أثاث القاعة وديكورها من مجسمات مرخصة CC BY 4.0، ومصادرها في أسفل الموقع.
+- المجسم التشريحي معدّل عن BodyParts3D, © The Database Center for Life Science، بترخيص CC BY-SA 2.1 JP، ونسخته المفتوحة في [`app/body.glb.gz`](app/body.glb.gz) مع [الترخيص](app/LICENSE-body.txt).
+- توزيع أنشطة علوم الطبيعة والحياة على السنوات مؤقت، ويحتاج مراجعة أستاذ المادة.
 
 © 2026 الأستاذ حكيم بوزورداز. جميع الحقوق محفوظة.
 

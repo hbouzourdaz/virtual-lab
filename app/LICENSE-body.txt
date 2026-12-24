@@ -1,0 +1,10 @@
+body.glb.gz — human anatomy model
+
+"BodyParts3D, (c) The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan"
+Source: https://lifesciencedb.jp/bp3d/   Licence: https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en
+
+Changes: selected parts merged per organ, simplified, re-scaled, re-coloured, packed as GLB + gzip.
+This modified model is distributed under the same licence (CC BY-SA 2.1 JP). You may copy, modify and
+share it under the same terms, with the attribution above. The rest of the software is not covered.
+
+المجسم التشريحي المعدّل متاح بالترخيص نفسه. يمكن نسخه وتعديله ومشاركته بذكر المصدر أعلاه وبالترخيص نفسه.
