@@ -16,6 +16,12 @@
 |---|---|
 | ![مخبر العلوم الطبيعية](img/bio.webp) | ![ساحة المتوسطة](img/yard.webp) |
 
+| الأقسام الثمانية | المسجد |
+|---|---|
+| ![قسم أثناء الدرس](img/class.webp) | ![المسجد أمام المتوسطة](img/mosque.webp) |
+
+يوم دراسي كامل من النشيد إلى آخر حصة حسب جدول أسبوعي تعدّله، ودور الأستاذ في درس يشارك فيه التلاميذ، وحركة محسوبة للأبواب والكرات والستائر وأجهزة القياس.
+
 تعليق عربي يقرأ الخطوات والأسئلة والشرح في الأنشطة كلها، وأصوات تتبع التجربة: الغليان والفوران والموقد والمحرك ونبض القلب. [اسمع عينة](https://hbouzourdaz.github.io/virtual-lab/audio/sample.mp3)
 
 ## من الأنشطة
@@ -33,10 +39,10 @@
 التجربة 7 أيام مجانًا. [الأسعار](https://hbouzourdaz.github.io/virtual-lab/#prices)
 
 ## التنزيل دون الموقع
-GitHub لا يقبل ملفًا أكبر من 100 ميغابايت، فالمثبّت في `download/` ثلاثة أجزاء. زر الموقع يجمعها ويفحصها وحده. يدويًا: نزّل الأجزاء الثلاثة في مجلد واحد، وافتح فيه موجه الأوامر (cmd) ونفّذ:
+GitHub لا يقبل ملفًا أكبر من 100 ميغابايت، فالمثبّت في `download/` أربعة أجزاء. زر الموقع يجمعها ويفحصها وحده. يدويًا: نزّل الأجزاء الثلاثة في مجلد واحد، وافتح فيه موجه الأوامر (cmd) ونفّذ:
 
 ```bat
-copy /b Scientific-Laboratory-Pro-Setup-2.3.0.exe.part1+Scientific-Laboratory-Pro-Setup-2.3.0.exe.part2+Scientific-Laboratory-Pro-Setup-2.3.0.exe.part3 Scientific-Laboratory-Pro-Setup-2.3.0.exe
+copy /b Scientific-Laboratory-Pro-Setup-2.5.0.exe.part1+Scientific-Laboratory-Pro-Setup-2.5.0.exe.part2+Scientific-Laboratory-Pro-Setup-2.5.0.exe.part3+Scientific-Laboratory-Pro-Setup-2.5.0.exe.part4 Scientific-Laboratory-Pro-Setup-2.5.0.exe
 ```
 
 بصمة SHA-256 للملف الناتج: `924969a5d726acf379be5b2249b7f681575730824377aeab320c95d6113b9c1f`
