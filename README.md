@@ -39,13 +39,13 @@
 التجربة 7 أيام مجانًا. [الأسعار](https://hbouzourdaz.github.io/virtual-lab/#prices)
 
 ## التنزيل دون الموقع
-GitHub لا يقبل ملفًا أكبر من 100 ميغابايت، فالمثبّت في `download/` أربعة أجزاء. زر الموقع يجمعها ويفحصها وحده. يدويًا: نزّل الأجزاء الثلاثة في مجلد واحد، وافتح فيه موجه الأوامر (cmd) ونفّذ:
+GitHub لا يقبل ملفًا أكبر من 100 ميغابايت، فالمثبّت في `download/` أربعة أجزاء. زر الموقع يجمعها ويفحصها وحده. يدويًا: نزّل الأجزاء الأربعة في مجلد واحد، وافتح فيه موجه الأوامر (cmd) ونفّذ:
 
 ```bat
-copy /b Scientific-Laboratory-Pro-Setup-2.6.0.exe.part1+Scientific-Laboratory-Pro-Setup-2.6.0.exe.part2+Scientific-Laboratory-Pro-Setup-2.6.0.exe.part3+Scientific-Laboratory-Pro-Setup-2.6.0.exe.part4 Scientific-Laboratory-Pro-Setup-2.6.0.exe
+copy /b Scientific-Laboratory-Pro-Setup-2.6.1.exe.part1+Scientific-Laboratory-Pro-Setup-2.6.1.exe.part2+Scientific-Laboratory-Pro-Setup-2.6.1.exe.part3+Scientific-Laboratory-Pro-Setup-2.6.1.exe.part4 Scientific-Laboratory-Pro-Setup-2.6.1.exe
 ```
 
-بصمة SHA-256 للملف الناتج: `924969a5d726acf379be5b2249b7f681575730824377aeab320c95d6113b9c1f`
+بصمة SHA-256 للملف الناتج: `c6c49e14126e5115b619a544a14e39b6ef07b4cb83a26b41d0ce0802a49572be`
 
 ## ملاحظات
 - يحتاج ويندوز 10 أو 11 (64 بت)، أو متصفحًا حديثًا يدعم WebGL 2.
