@@ -42,7 +42,7 @@
 GitHub لا يقبل ملفًا أكبر من 100 ميغابايت، فالمثبّت في `download/` أربعة أجزاء. زر الموقع يجمعها ويفحصها وحده. يدويًا: نزّل الأجزاء الثلاثة في مجلد واحد، وافتح فيه موجه الأوامر (cmd) ونفّذ:
 
 ```bat
-copy /b Scientific-Laboratory-Pro-Setup-2.5.0.exe.part1+Scientific-Laboratory-Pro-Setup-2.5.0.exe.part2+Scientific-Laboratory-Pro-Setup-2.5.0.exe.part3+Scientific-Laboratory-Pro-Setup-2.5.0.exe.part4 Scientific-Laboratory-Pro-Setup-2.5.0.exe
+copy /b Scientific-Laboratory-Pro-Setup-2.6.0.exe.part1+Scientific-Laboratory-Pro-Setup-2.6.0.exe.part2+Scientific-Laboratory-Pro-Setup-2.6.0.exe.part3+Scientific-Laboratory-Pro-Setup-2.6.0.exe.part4 Scientific-Laboratory-Pro-Setup-2.6.0.exe
 ```
 
 بصمة SHA-256 للملف الناتج: `924969a5d726acf379be5b2249b7f681575730824377aeab320c95d6113b9c1f`

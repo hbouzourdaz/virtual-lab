@@ -1,4 +1,4 @@
-const C='vlab-gate-387d4afc5d',V='vlab-voice-63c218f8e7',F=["./","./bottle.webp","./type.bin","./manifest.webmanifest","./icon.svg","./icon-192.png","./icon-512.png"];
+const C='vlab-gate-b659fb9e0f',V='vlab-voice-63c218f8e7',F=["./","./bottle.webp","./type.bin","./manifest.webmanifest","./icon.svg","./icon-192.png","./icon-512.png"];
 /* التعليق الصوتي في مخزن مستقل يبقى بين النسخ. الكتلة الكبيرة تُخزن عند أول فتح فلا تُنزّل مرتين. وعند التحديث تُنزّل مع النسخة الجديدة قبل حذف القديمة */
 self.addEventListener('install',e=>e.waitUntil(caches.keys().then(async k=>{const old=k.some(x=>x.startsWith('vlab-gate-')&&x!==C),c=await caches.open(C);await c.addAll([...F,...(old?['./lab.bin']:[])].map(u=>new Request(u,{cache:'reload'})));await self.skipWaiting()})));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('vlab-')&&x!==C&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
