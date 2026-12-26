@@ -6,19 +6,19 @@
 
 **[زر الموقع](https://hbouzourdaz.github.io/virtual-lab/)** · **[نزّل نسخة ويندوز](https://hbouzourdaz.github.io/virtual-lab/#download)** · **[افتح نسخة الويب](https://hbouzourdaz.github.io/virtual-lab/app/)**
 
-![من داخل المختبر](img/og.jpg)
+![من داخل المختبر](docs/img/og.jpg)
 
 | القاعة الحديثة | ورشة العلوم الفيزيائية |
 |---|---|
-| ![القاعة الحديثة](img/hall.webp) | ![ورشة العلوم الفيزيائية](img/shop.webp) |
+| ![القاعة الحديثة](docs/img/hall.webp) | ![ورشة العلوم الفيزيائية](docs/img/shop.webp) |
 
 | مخبر العلوم الطبيعية والحياة | ساحة المتوسطة |
 |---|---|
-| ![مخبر العلوم الطبيعية](img/bio.webp) | ![ساحة المتوسطة](img/yard.webp) |
+| ![مخبر العلوم الطبيعية](docs/img/bio.webp) | ![ساحة المتوسطة](docs/img/yard.webp) |
 
 | الأقسام الثمانية | المسجد |
 |---|---|
-| ![قسم أثناء الدرس](img/class.webp) | ![المسجد أمام المتوسطة](img/mosque.webp) |
+| ![قسم أثناء الدرس](docs/img/class.webp) | ![المسجد أمام المتوسطة](docs/img/mosque.webp) |
 
 يوم دراسي كامل من النشيد إلى آخر حصة حسب جدول أسبوعي تعدّله، ودور الأستاذ في درس يشارك فيه التلاميذ، وحركة محسوبة للأبواب والكرات والستائر وأجهزة القياس.
 
@@ -27,9 +27,9 @@
 ## من الأنشطة
 | | | |
 |---|---|---|
-| ![](img/a/m4-ion.webp) أي محلول ينقل التيار؟ | ![](img/a/m2-flame.webp) لهب أزرق أم لهب أصفر؟ | ![](img/a/l3-add.webp) أحمر + أخضر + أزرق |
-| ![](img/a/b0-onion.webp) بشرة البصل تحت المجهر | ![](img/a/b0-puzzle.webp) فكك الجسم وركّبه | ![](img/a/b2-forest.webp) من يأكل من في الغابة؟ |
-| ![](img/a/e3-ohm.webp) ارسم U بدلالة I | ![](img/a/m1-chroma.webp) هل الحبر خليط؟ | ![](img/a/l1-day.webp) الليل والنهار في الجزائر |
+| ![](docs/img/a/m4-ion.webp) أي محلول ينقل التيار؟ | ![](docs/img/a/m2-flame.webp) لهب أزرق أم لهب أصفر؟ | ![](docs/img/a/l3-add.webp) أحمر + أخضر + أزرق |
+| ![](docs/img/a/b0-onion.webp) بشرة البصل تحت المجهر | ![](docs/img/a/b0-puzzle.webp) فكك الجسم وركّبه | ![](docs/img/a/b2-forest.webp) من يأكل من في الغابة؟ |
+| ![](docs/img/a/e3-ohm.webp) ارسم U بدلالة I | ![](docs/img/a/m1-chroma.webp) هل الحبر خليط؟ | ![](docs/img/a/l1-day.webp) الليل والنهار في الجزائر |
 
 ## التفعيل
 1. افتح نسخة ويندوز أو نسخة الويب، فيظهر معرّف جهازك.
@@ -52,8 +52,8 @@ copy /b Scientific-Laboratory-Pro-Setup-2.7.2.exe.part1+Scientific-Laboratory-Pr
 - قد يعرض ويندوز تحذير SmartScreen لأن الملف غير موقّع بشهادة: «مزيد من المعلومات» ثم «تشغيل على أي حال».
 - مشروع مستقل، غير صادر عن وزارة التربية الوطنية.
 - أثاث القاعة وديكورها من مجسمات مرخصة CC BY 4.0، ومصادرها في أسفل الموقع.
-- المجسم التشريحي معدّل عن BodyParts3D, © The Database Center for Life Science، بترخيص CC BY-SA 2.1 JP، ونسخته المفتوحة في [`app/body.glb.gz`](app/body.glb.gz) مع [الترخيص](app/LICENSE-body.txt).
-- التعليق العربي مولّد مسبقًا بـ [Piper](https://github.com/OHF-voice/piper1-gpl)، صوت ar_JO-kareem. التفاصيل في [LICENSE-voice.txt](app/LICENSE-voice.txt).
+- المجسم التشريحي معدّل عن BodyParts3D, © The Database Center for Life Science، بترخيص CC BY-SA 2.1 JP، ونسخته المفتوحة في [`app/body.glb.gz`](docs/app/body.glb.gz) مع [الترخيص](docs/app/LICENSE-body.txt).
+- التعليق العربي مولّد مسبقًا بـ [Piper](https://github.com/OHF-voice/piper1-gpl)، صوت ar_JO-kareem. التفاصيل في [LICENSE-voice.txt](docs/app/LICENSE-voice.txt).
 - توزيع أنشطة علوم الطبيعة والحياة على السنوات مؤقت، ويحتاج مراجعة أستاذ المادة.
 
 © 2026 الأستاذ حكيم بوزورداز. جميع الحقوق محفوظة.
