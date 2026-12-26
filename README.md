@@ -2,7 +2,7 @@
 
 # Scientific Laboratory Pro — المختبر الافتراضي
 
-مختبر علوم ثلاثي الأبعاد للتعليم المتوسط: 161 نشاطًا عمليًا في الفيزياء والكيمياء وعلوم الطبيعة والحياة، تُنجز باليدين في أربعة أماكن تتجول فيها. يعمل دون إنترنت بعد التفعيل.
+مختبر علوم ثلاثي الأبعاد للتعليم المتوسط: 163 نشاطًا عمليًا في الفيزياء والكيمياء وعلوم الطبيعة والحياة، تُنجز باليدين في أربعة أماكن تتجول فيها. يعمل دون إنترنت بعد التفعيل.
 
 **[زر الموقع](https://hbouzourdaz.github.io/virtual-lab/)** · **[نزّل نسخة ويندوز](https://hbouzourdaz.github.io/virtual-lab/#download)** · **[نزّل تطبيق أندرويد](https://hbouzourdaz.github.io/virtual-lab/#android)** · **[افتح نسخة الويب](https://hbouzourdaz.github.io/virtual-lab/app/)**
 
@@ -42,10 +42,10 @@
 GitHub لا يقبل ملفًا أكبر من 100 ميغابايت، فالمثبّت في `docs/download/` أربعة أجزاء. زر الموقع يجمعها ويفحصها وحده. يدويًا: نزّل الأجزاء الأربعة في مجلد واحد، وافتح فيه موجه الأوامر (cmd) ونفّذ:
 
 ```bat
-copy /b Scientific-Laboratory-Pro-Setup-2.7.2.exe.part1+Scientific-Laboratory-Pro-Setup-2.7.2.exe.part2+Scientific-Laboratory-Pro-Setup-2.7.2.exe.part3+Scientific-Laboratory-Pro-Setup-2.7.2.exe.part4 Scientific-Laboratory-Pro-Setup-2.7.2.exe
+copy /b Scientific-Laboratory-Pro-Setup-2.8.0.exe.part1+Scientific-Laboratory-Pro-Setup-2.8.0.exe.part2+Scientific-Laboratory-Pro-Setup-2.8.0.exe.part3+Scientific-Laboratory-Pro-Setup-2.8.0.exe.part4 Scientific-Laboratory-Pro-Setup-2.8.0.exe
 ```
 
-بصمة SHA-256 للملف الناتج: `286c6ec916f859024c3e0224489a6cc32fda6f5fa373ba01f9352d854a8dd5a2`
+بصمة SHA-256 للملف الناتج: `c94d70a2d7083c6cea005194e28fd68271b4e09dd92cc21d30c91d172d6a27d4`
 
 ## ملاحظات
 - يحتاج ويندوز 10 أو 11 (64 بت)، أو أندرويد 8 فأحدث، أو متصفحًا حديثًا يدعم WebGL 2.
