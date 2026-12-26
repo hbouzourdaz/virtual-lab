@@ -4,7 +4,7 @@
 
 مختبر علوم ثلاثي الأبعاد للتعليم المتوسط: 161 نشاطًا عمليًا في الفيزياء والكيمياء وعلوم الطبيعة والحياة، تُنجز باليدين في أربعة أماكن تتجول فيها. يعمل دون إنترنت بعد التفعيل.
 
-**[زر الموقع](https://hbouzourdaz.github.io/virtual-lab/)** · **[نزّل نسخة ويندوز](https://hbouzourdaz.github.io/virtual-lab/#download)** · **[افتح نسخة الويب](https://hbouzourdaz.github.io/virtual-lab/app/)**
+**[زر الموقع](https://hbouzourdaz.github.io/virtual-lab/)** · **[نزّل نسخة ويندوز](https://hbouzourdaz.github.io/virtual-lab/#download)** · **[نزّل تطبيق أندرويد](https://hbouzourdaz.github.io/virtual-lab/#android)** · **[افتح نسخة الويب](https://hbouzourdaz.github.io/virtual-lab/app/)**
 
 ![من داخل المختبر](docs/img/og.jpg)
 
@@ -32,14 +32,14 @@
 | ![](docs/img/a/e3-ohm.webp) ارسم U بدلالة I | ![](docs/img/a/m1-chroma.webp) هل الحبر خليط؟ | ![](docs/img/a/l1-day.webp) الليل والنهار في الجزائر |
 
 ## التفعيل
-1. افتح نسخة ويندوز أو نسخة الويب، فيظهر معرّف جهازك.
+1. افتح نسخة ويندوز أو أندرويد أو الويب، فيظهر معرّف جهازك.
 2. أرسل الطلب عبر واتساب أو تيليغرام من الشاشة نفسها، أو من [الموقع](https://hbouzourdaz.github.io/virtual-lab/activate/).
 3. ألصق الرد كاملًا في خانة رمز التفعيل.
 
 التجربة 7 أيام مجانًا. [الأسعار](https://hbouzourdaz.github.io/virtual-lab/#prices)
 
 ## التنزيل دون الموقع
-GitHub لا يقبل ملفًا أكبر من 100 ميغابايت، فالمثبّت في `download/` أربعة أجزاء. زر الموقع يجمعها ويفحصها وحده. يدويًا: نزّل الأجزاء الأربعة في مجلد واحد، وافتح فيه موجه الأوامر (cmd) ونفّذ:
+GitHub لا يقبل ملفًا أكبر من 100 ميغابايت، فالمثبّت في `docs/download/` أربعة أجزاء. زر الموقع يجمعها ويفحصها وحده. يدويًا: نزّل الأجزاء الأربعة في مجلد واحد، وافتح فيه موجه الأوامر (cmd) ونفّذ:
 
 ```bat
 copy /b Scientific-Laboratory-Pro-Setup-2.7.2.exe.part1+Scientific-Laboratory-Pro-Setup-2.7.2.exe.part2+Scientific-Laboratory-Pro-Setup-2.7.2.exe.part3+Scientific-Laboratory-Pro-Setup-2.7.2.exe.part4 Scientific-Laboratory-Pro-Setup-2.7.2.exe
@@ -48,7 +48,7 @@ copy /b Scientific-Laboratory-Pro-Setup-2.7.2.exe.part1+Scientific-Laboratory-Pr
 بصمة SHA-256 للملف الناتج: `286c6ec916f859024c3e0224489a6cc32fda6f5fa373ba01f9352d854a8dd5a2`
 
 ## ملاحظات
-- يحتاج ويندوز 10 أو 11 (64 بت)، أو متصفحًا حديثًا يدعم WebGL 2.
+- يحتاج ويندوز 10 أو 11 (64 بت)، أو أندرويد 8 فأحدث، أو متصفحًا حديثًا يدعم WebGL 2.
 - قد يعرض ويندوز تحذير SmartScreen لأن الملف غير موقّع بشهادة: «مزيد من المعلومات» ثم «تشغيل على أي حال».
 - مشروع مستقل، غير صادر عن وزارة التربية الوطنية.
 - أثاث القاعة وديكورها من مجسمات مرخصة CC BY 4.0، ومصادرها في أسفل الموقع.
